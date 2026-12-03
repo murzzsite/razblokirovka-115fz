@@ -192,7 +192,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/6NBQAEVEPU'
     const pct = 35000 / lost * 100;
     $('#cmp').textContent = lost <= 35000
       ? 'Пока простой обходится дешевле услуги. Но оборот стоит каждый день, и в конце срока банк может закрыть счёт.'
-      : 'Стоимость нашей работы от 35 000 ₽ — это ' + (pct < 1 ? 'меньше 1 %' : pct.toFixed(pct < 10 ? 1 : 0).replace('.', ',') + ' %') + ' от этой суммы.';
+      : 'Стоимость нашей работы от 35 000 ₽, это ' + (pct < 1 ? 'меньше 1 %' : pct.toFixed(pct < 10 ? 1 : 0).replace('.', ',') + ' %') + ' от этой суммы.';
   };
   [turn, days].forEach(el => el.addEventListener('input', () => { touched = true; calc(); }));
   calc();
@@ -316,4 +316,13 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/6NBQAEVEPU'
     gate.close();
   });
   $('#gateX')?.addEventListener('click', () => gate.close());
+})();
+
+/* ---------- cookie ---------- */
+(() => {
+  const ck = document.getElementById('cookie'); if (!ck) return;
+  let seen = false;
+  try { seen = localStorage.getItem('rb_cookie_ok') === '1'; } catch (e) {}
+  if (!seen) ck.hidden = false;
+  document.getElementById('cookieOk').addEventListener('click', () => { ck.hidden = true; try { localStorage.setItem('rb_cookie_ok', '1'); } catch (e) {} });
 })();
