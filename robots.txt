@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/razblokirovka-115fz/sitemap.xml
+Sitemap: https://115fz.isn-consult-group.ru/sitemap.xml
