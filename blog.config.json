@@ -19,7 +19,7 @@
   "ctaUrl": "/#contact",
   "disclaimer": "Статья носит информационный характер. Решение по каждому обращению зависит от документов и обстоятельств, исход никто гарантировать не может.",
   "telegramNotify": true,
-  "cadenceDays": 7,
+  "cadenceDays": 3,
   "homeLatest": 3,
   "staticPages": [
     "/",
