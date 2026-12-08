@@ -1,0 +1,41 @@
+{
+  "siteName": "ISN Consult Group",
+  "siteUrl": "https://115fz.isn-consult-group.ru",
+  "lang": "ru",
+  "repo": "murzzsite/razblokirovka-115fz",
+  "ref": "6NBQAEVEPU",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от ISN Consult Group",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "ISN Consult Group",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку: разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "Статья носит информационный характер. Решение по каждому обращению зависит от документов и обстоятельств, исход никто гарантировать не может.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "c00afa39500f5c24c0f14fcce94cd291",
+  "previewSecret": "92f269dc06fbb3d8",
+  "theme": {
+    "accent": "var(--blue)",
+    "accent-soft": "var(--mint)",
+    "bg": "var(--field)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)"
+  },
+  "redirects": {
+    "ip-krasnaya-zona.html": "ip-krasnaya-zona"
+  }
+}
