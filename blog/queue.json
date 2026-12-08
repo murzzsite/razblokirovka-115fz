@@ -1,25 +1,19 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
   "updated": "2026-12-08",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "bank-otkazal-komissiya-banka-rossii",
-      "path": "articles/bank-otkazal-komissiya-banka-rossii.md",
       "title": "Банк отказал по 115-ФЗ: как обратиться в комиссию при Банке России",
-      "description": "Что делать, если банк не принял пояснения по 115-ФЗ: повторное обращение в банк, межведомственная комиссия при Банке России, документы.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/1c6c0bcd4952/bank-otkazal-komissiya-banka-rossii/"
+      "date": "2026-12-10"
     },
     {
       "slug": "bank-zaprosil-dokumenty-115-fz",
-      "path": "articles/bank-zaprosil-dokumenty-115-fz.md",
       "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
-      "description": "Как ответить на запрос банка по 115-ФЗ: что проверить в письме, какие документы собрать, как написать пояснения и чего избегать.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/5615f167c35d/bank-zaprosil-dokumenty-115-fz/"
+      "date": "2026-12-13"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "ip-krasnaya-zona",
