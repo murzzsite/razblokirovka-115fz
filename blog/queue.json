@@ -1,29 +1,22 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
   "updated": "2026-12-10",
-  "awaiting": [
-    {
-      "slug": "proverka-kontragenta-pered-sdelkoy",
-      "path": "articles/proverka-kontragenta-pered-sdelkoy.md",
-      "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
-      "description": "Как ИП и ООО проверить контрагента до сделки и что сохранить, чтобы потом объяснить банку платежи по 115-ФЗ. Простой список действий.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/17f39298b658/proverka-kontragenta-pered-sdelkoy/"
-    },
-    {
-      "slug": "snyatie-nalichnyh-ip-i-ooo",
-      "path": "articles/snyatie-nalichnyh-ip-i-ooo.md",
-      "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
-      "description": "Почему крупные и регулярные снятия наличных вызывают вопросы банка по 115-ФЗ, чем подтвердить расходы и как подготовить пояснения.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/d51937934d5b/snyatie-nalichnyh-ip-i-ooo/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [
     {
       "slug": "bank-zaprosil-dokumenty-115-fz",
       "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "proverka-kontragenta-pered-sdelkoy",
+      "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
+      "date": "2026-12-16"
+    },
+    {
+      "slug": "snyatie-nalichnyh-ip-i-ooo",
+      "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
+      "date": "2026-12-19"
     }
   ],
   "published": [
