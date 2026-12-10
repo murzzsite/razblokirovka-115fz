@@ -1,13 +1,8 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "bank-otkazal-komissiya-banka-rossii",
-      "title": "Банк отказал по 115-ФЗ: как обратиться в комиссию при Банке России",
-      "date": "2026-12-10"
-    },
     {
       "slug": "bank-zaprosil-dokumenty-115-fz",
       "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "bank-otkazal-komissiya-banka-rossii",
+      "title": "Банк отказал по 115-ФЗ: как обратиться в комиссию при Банке России",
+      "url": "https://115fz.isn-consult-group.ru/blog/bank-otkazal-komissiya-banka-rossii/",
+      "date": "2026-12-10"
+    },
     {
       "slug": "ip-krasnaya-zona",
       "title": "ИП попал в красную зону ЦБ после переводов себе на карту: случай из практики",
