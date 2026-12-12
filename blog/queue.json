@@ -1,13 +1,8 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "bank-zaprosil-dokumenty-115-fz",
-      "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
-      "date": "2026-12-13"
-    },
     {
       "slug": "proverka-kontragenta-pered-sdelkoy",
       "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "bank-zaprosil-dokumenty-115-fz",
+      "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
+      "url": "https://115fz.isn-consult-group.ru/blog/bank-zaprosil-dokumenty-115-fz/",
+      "date": "2026-12-13"
+    },
     {
       "slug": "bank-otkazal-komissiya-banka-rossii",
       "title": "Банк отказал по 115-ФЗ: как обратиться в комиссию при Банке России",
