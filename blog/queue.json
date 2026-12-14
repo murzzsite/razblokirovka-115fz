@@ -1,7 +1,16 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "tranzitnye-operacii-po-schetu",
+      "path": "articles/tranzitnye-operacii-po-schetu.md",
+      "title": "Банк увидел транзит по счёту: как объяснить операции",
+      "description": "Почему банк считает операции транзитными, какие документы показывают экономический смысл и как ответить на запрос по 115-ФЗ ИП и ООО.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/d3e8f296c44d/tranzitnye-operacii-po-schetu/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "proverka-kontragenta-pered-sdelkoy",
