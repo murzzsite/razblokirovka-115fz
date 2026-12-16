@@ -1,13 +1,8 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "proverka-kontragenta-pered-sdelkoy",
-      "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
-      "date": "2026-12-16"
-    },
     {
       "slug": "snyatie-nalichnyh-ip-i-ooo",
       "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "proverka-kontragenta-pered-sdelkoy",
+      "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
+      "url": "https://115fz.isn-consult-group.ru/blog/proverka-kontragenta-pered-sdelkoy/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "bank-zaprosil-dokumenty-115-fz",
       "title": "Банк запросил документы по 115-ФЗ: как подготовить ответ",
