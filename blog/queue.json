@@ -1,13 +1,8 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "snyatie-nalichnyh-ip-i-ooo",
-      "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
-      "date": "2026-12-19"
-    },
     {
       "slug": "tranzitnye-operacii-po-schetu",
       "title": "Банк увидел транзит по счёту: как объяснить операции",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "snyatie-nalichnyh-ip-i-ooo",
+      "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
+      "url": "https://115fz.isn-consult-group.ru/blog/snyatie-nalichnyh-ip-i-ooo/",
+      "date": "2026-12-19"
+    },
     {
       "slug": "proverka-kontragenta-pered-sdelkoy",
       "title": "Как проверить контрагента, чтобы потом объяснить платёж банку",
