@@ -1,15 +1,15 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "tranzitnye-operacii-po-schetu",
       "title": "Банк увидел транзит по счёту: как объяснить операции",
+      "url": "https://115fz.isn-consult-group.ru/blog/tranzitnye-operacii-po-schetu/",
       "date": "2026-12-22"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "snyatie-nalichnyh-ip-i-ooo",
       "title": "Снятие наличных и вопросы банка: что подтверждать и чем",
