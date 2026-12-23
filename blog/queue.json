@@ -1,17 +1,14 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
   "updated": "2026-12-23",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "ogranichenie-internet-banka-chto-utochnit",
-      "path": "articles/ogranichenie-internet-banka-chto-utochnit.md",
       "title": "Интернет-банк ограничен: что уточнить перед ответом банку",
-      "description": "Вход в интернет-банк есть, но отдельные функции недоступны? Сначала зафиксируйте, какая именно операция ограничена, и запросите объяснение банка. Это помогает понять, какие сведения понадобятся.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://115fz.isn-consult-group.ru/blog/preview/a41e226513d9/ogranichenie-internet-banka-chto-utochnit/"
+      "date": "2026-12-25"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "tranzitnye-operacii-po-schetu",
