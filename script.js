@@ -317,12 +317,3 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/6NBQAEVEPU'
   });
   $('#gateX')?.addEventListener('click', () => gate.close());
 })();
-
-/* ---------- cookie ---------- */
-(() => {
-  const ck = document.getElementById('cookie'); if (!ck) return;
-  let seen = false;
-  try { seen = localStorage.getItem('rb_cookie_ok') === '1'; } catch (e) {}
-  if (!seen) ck.hidden = false;
-  document.getElementById('cookieOk').addEventListener('click', () => { ck.hidden = true; try { localStorage.setItem('rb_cookie_ok', '1'); } catch (e) {} });
-})();
