@@ -5,7 +5,7 @@ slug: "ogranichenie-internet-banka-chto-utochnit"
 h1: "Интернет-банк ограничен: что уточнить перед ответом банку"
 category: "115-ФЗ"
 keywords: []
-status: approved
+status: published
 notified: true
 date: 2026-12-25
 ---

@@ -1,15 +1,15 @@
 {
   "site": "https://115fz.isn-consult-group.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "ogranichenie-internet-banka-chto-utochnit",
       "title": "Интернет-банк ограничен: что уточнить перед ответом банку",
+      "url": "https://115fz.isn-consult-group.ru/blog/ogranichenie-internet-banka-chto-utochnit/",
       "date": "2026-12-25"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "tranzitnye-operacii-po-schetu",
       "title": "Банк увидел транзит по счёту: как объяснить операции",
