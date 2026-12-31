@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Опись файлов для ответа на запрос банка | ISN Consult Group</title>
+<meta name="description" content="Составьте рабочую опись файлов по пунктам запроса банка. Проверьте пропуски и повторяющиеся имена. Скачайте текстовый список без загрузки документов.">
+<link rel="canonical" href="https://115fz.isn-consult-group.ru/opis.html">
+<meta property="og:url" content="https://115fz.isn-consult-group.ru/opis.html">
+<meta property="og:title" content="Опись файлов для ответа банку">
+<meta property="og:description" content="Разложите файлы по пунктам запроса и сохраните список. Документы остаются у вас.">
+<meta property="og:image" content="https://115fz.isn-consult-group.ru/og.png">
+<link rel="icon" href="favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1e293b;background:#eef3fb;font:17px/1.49 'Golos Text','Segoe UI',sans-serif;--blue:#1e3a8a;--accent:#2654af;--line:#c8d3e2}
+header{background:#193a82;color:white}.wrap{max-width:1180px;width:92%;margin:auto}
+header .wrap,.tools,.summary,footer,.consult{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header .wrap{padding:16px 0}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}.brand svg{width:26px;height:30px}
+a{color:inherit;text-underline-offset:.2em}h1,h2,.summary strong{font-family:Geologica,'Segoe UI',sans-serif;letter-spacing:-.03em;line-height:1.09}
+h1{font-size:clamp(34px,4.6vw,60px);margin:38px 0 16px;text-wrap:balance;max-width:24ch;color:#182f60}
+p{margin:0 0 12px;max-width:70ch}.intro{font-size:clamp(17px,1.55vw,21px)}
+.notice{display:flex;align-items:flex-start;gap:10px;color:#294371;margin:22px 0 26px}.notice svg{flex:none;margin-top:3px}.notice p{font-size:16px;margin:0;max-width:85ch}
+.sheet{background:white;border:1px solid var(--line);border-radius:8px;overflow:hidden}.summary{padding:22px 25px;border-bottom:1px solid var(--line)}
+.summary strong{font-size:clamp(22px,2.4vw,32px);font-variant-numeric:tabular-nums}.summary small{display:block;color:#4c5a74;font-size:15px;margin-top:7px}
+progress{width:clamp(135px,24vw,285px);max-width:100%;height:11px;border:0;border-radius:4px;background:#dce5f2;accent-color:#07825f;overflow:hidden}progress::-webkit-progress-bar{background:#dce5f2}progress::-webkit-progress-value{background:#07825f}
+.columns,.entry{display:grid;grid-template-columns:104px 1.1fr 1.5fr 178px 44px;gap:12px;padding:12px 24px;align-items:start}.columns{font-weight:600;background:#f6f9fc;font-size:15px;color:#405373}.entry{border-bottom:1px solid #dfe6f0;padding-block:15px}
+.entry label{display:grid;min-width:0;gap:5px}.entry label span{clip-path:inset(100%);height:1px;width:1px;position:absolute;overflow:hidden}
+input,select,button{font:inherit;color:inherit;min-width:0}input,select{width:100%;background:#fff;border:1px solid #93a6c1;border-radius:5px;padding:10px 11px;font-size:16px;height:46px}
+input::placeholder{color:#66778d}select{font-weight:500;cursor:pointer}select[data-ready=yes]{color:#056046;background:#edfaf5;border-color:#94c8b9}
+button{border:1px solid #8296b8;color:#193b82;background:white;min-height:44px;padding:10px 17px;font-weight:600;cursor:pointer;border-radius:6px}
+button:hover{background:#edf3ff}button:disabled{opacity:.52;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e4a126;outline-offset:3px}
+.remove{border:0;font-size:24px;padding:0;width:44px;line-height:1;color:#586985}.remove:hover{color:#941c36;background:#ffeff1}
+.problem{color:#a32234;font-size:15px;grid-column:1/-1}.problem:empty{display:none}input[aria-invalid=true]{border-color:#b12433;background:#fff7f7}
+.tools{padding:17px 24px}.secondary{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#add{background:#e8effd;border-color:transparent}.link{font-weight:500;border:0;padding:4px 6px;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.actions{display:flex;gap:12px;margin:22px 0 14px;flex-wrap:wrap}.primary{background:var(--blue);color:white;border-color:var(--blue)}.primary:hover{background:#214dab}
+#preview{display:none;padding:17px;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:white;border-left:4px solid var(--blue)}#preview.visible{display:block}
+#actionResult{color:#2c507a;font-size:16px}#actionResult:empty{display:none}.fine{color:#495a75;font-size:15px}
+.consult{margin:38px 0 25px;padding-top:26px;border-top:1px solid var(--line)}.consult h2{font-size:clamp(24px,2.9vw,36px);margin:0 0 12px}.consult p{max-width:62ch}.cta{display:inline-block;background:var(--blue);color:#fff;border-radius:6px;text-decoration:none;font-weight:600;padding:14px 21px}
+footer{padding:20px 0 35px;border-top:1px solid var(--line);font-size:15px}.print{display:none}
+@media(max-width:895px){.columns{display:none}.entry{grid-template-columns: minmax(75px,1fr) minmax(135px,2fr) 44px;padding:16px;gap:12px}.entry label span{position:static;width:auto;height:auto;clip-path:none;display:block;font-size:14px;font-weight:600}
+.entry label:nth-child(1){grid-column:1;grid-row:1}.entry label:nth-child(4){grid-column:2;grid-row:1}.entry label:nth-child(2),.entry label:nth-child(3){grid-column:1/-1}.remove{grid-column:3;grid-row:1;align-self:end}.entry:nth-child(even){background:#f7f9fd}
+.tools,.summary{padding:16px}.actions{gap:9px}.actions button{flex:1 1 auto;padding:10px 12px}progress{width:100%}.consult{margin-top:24px}.cta{width:100%;text-align:center}h1{margin-top:27px}}
+@media(max-width:400px){.wrap{width:94%}header{font-size:14px}.entry{padding:12px;gap:8px}.entry input,.entry select{padding-inline:7px}.summary{gap:10px}.secondary{gap:6px}.link{font-size:15px}}
+@media print{body{background:#fff;font-size:12pt}.wrap{width:100%}header{background:none;color:#000}header a:last-child,.sheet,.notice,.actions,.intro,.fine,.consult,footer,#preview,#preview.visible,#actionResult,noscript{display:none}.print{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}h1{font-size:22pt}}
+</style></head>
+<body><header><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 30 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 2h14l8 8v22H4z M18 2v9h8 M9 17h12 M9 23h12"/></svg>ISN Consult Group</a><a href="./">На главную</a></div></header>
+<main class="wrap">
+<h1>Опись файлов для ответа на запрос банка</h1>
+<p class="intro">Выпишите пункты из своего запроса. Для каждого файла добавьте строку и отметьте, что уже проверили. Если к пункту относятся два файла, повторите его номер.</p>
+<div class="notice"><svg width="20" height="22" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="9" width="16" height="11" rx="2"/><path d="M5 9V6a5 5 0 0 1 10 0v3M10 13v4"/></svg><p>Файлы загружать не нужно. Строки обрабатываются в этой вкладке. Используйте условные обозначения без ФИО, реквизитов и номеров счетов. Скачайте опись до закрытия страницы.</p></div>
+<noscript>Для составления описи включите JavaScript в браузере.</noscript>
+<section class="sheet" aria-label="Рабочая опись">
+<div class="summary"><div aria-live="polite"><strong id="count">Заполните первую строку</strong><small id="hint">Сверяйте названия с файлами в вашей папке.</small></div><progress id="progress" value="0" max="1" aria-label="Сколько файлов отмечено готовыми"></progress></div>
+<div class="columns" aria-hidden="true"><span>Пункт</span><span>Что запрошено</span><span>Имя файла</span><span>Состояние</span><span></span></div>
+<div id="items"></div>
+<div class="tools"><button id="add">+ Добавить строку</button><div class="secondary"><button class="link" id="sample">Показать пример</button><button class="link" id="clear" hidden>Убрать пример</button><button class="link" id="undo" hidden>Вернуть строку</button></div></div>
+</section>
+<div class="actions"><button id="save" class="primary">Скачать опись .txt</button><button id="copy">Скопировать</button><button id="print">Печать</button></div>
+<p role="status" id="actionResult"></p><pre id="preview"></pre><pre id="paper" class="print"></pre>
+<p class="fine">Это рабочий список для ИП и организаций. Отметка «Проверено» означает, что вы сами сверили файл. Состав приложений и способ отправки уточняйте в запросе вашего банка.</p>
+<section class="consult"><div><h2>Остались вопросы по запросу?</h2><p>Опишите специалисту ISN Consult Group, какой пункт вызвал затруднение. Заполненная опись останется на этой странице.</p></div><a class="cta" href="./#contact" target="_blank" rel="noopener noreferrer">Обсудить запрос</a></section>
+<footer><a href="./podgotovka.html" target="_blank" rel="noopener noreferrer">Памятка перед сбором документов</a><a href="./privacy.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a></footer>
+</main>
+<template id="row"><div class="entry">
+<label><span>Пункт</span><input type="text" placeholder="1.1" autocomplete="off" maxlength="24" spellcheck="false"></label>
+<label><span>Что запрошено</span><input type="text" placeholder="Например, договор" maxlength="120" autocomplete="off" spellcheck="false"></label>
+<label><span>Имя файла</span><input type="text" placeholder="01_dogovor.pdf" maxlength="150" autocomplete="off" spellcheck="false"></label>
+<label><span>Состояние</span><select><option>Найти</option><option>Сверить</option><option>Проверено</option></select></label>
+<button class="remove" aria-label="Удалить строку">×</button><div class="problem"></div>
+</div></template>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id),items=byId('items');
+let removed=null,serial=0;
+function add(values=['','','',0],before=null){
+ const row=byId('row').content.firstElementChild.cloneNode(true),fields=[...row.querySelectorAll('input,select')];
+ const uid='note-'+(++serial);
+ row.querySelector('.problem').id=uid;
+ fields.forEach((f,i)=>{if(i===3)f.selectedIndex=values[i];else f.value=values[i];f.setAttribute('aria-describedby',uid)});
+ row.querySelector('button').onclick=()=>{
+  removed={values:read(row),index:[...items.children].indexOf(row)};
+  row.remove();if(!items.children.length)add();byId('undo').hidden=false;update();
+  byId('undo').focus()
+ };
+ items.insertBefore(row,before);return fields[0]
+}
+function read(row){return [...row.querySelectorAll('input')].map(x=>x.value.trim()).concat(row.querySelector('select').selectedIndex)}
+function update(){
+ byId('preview').className='';byId('preview').textContent='';byId('actionResult').textContent='';
+ byId('clear').hidden=![...items.children].every(row=>JSON.stringify(read(row))===row.dataset.example);
+ const rows=[...items.children],vals=rows.map(read),names=new Map(),lines=[];
+ for(const a of vals){const key=a[2].toLowerCase();if(key)names.set(key,(names.get(key)||0)+1)}
+ let total=0,ready=0,duplicate=0;
+ rows.forEach((row,i)=>{
+  const [num,what,file,stage]=vals[i],select=row.querySelector('select'),note=row.querySelector('.problem');
+  row.querySelector('button').setAttribute('aria-label','Удалить строку '+(i+1));
+  const used=!!(num||what||file||stage),dupe=names.get(file.toLowerCase())>1;
+  const empty=[!num,!what,!file];const valid=used&&!empty.includes(true)&&!dupe&&stage===2;
+  const warnings=[];
+  if(dupe){duplicate++;warnings.push('Имя повторяется. Если файл общий, укажите оба пункта в одной строке.')}
+  if(stage===2&&empty.includes(true))warnings.push('Для отметки «Проверено» заполните все три поля.');
+  row.querySelectorAll('input').forEach((el,j)=>el.setAttribute('aria-invalid',String(!!((stage===2&&empty[j])||(j===2&&dupe)))));
+  select.dataset.ready=valid?'yes':'no';note.textContent=warnings.join(' ');
+  if(!used)return;
+  total++;if(valid)ready++;
+  const status=valid?'Проверено':stage===2?'Требует сверки':select.value;
+  lines.push('Пункт '+(num||'не указан')+' — '+(what||'уточнить название')+'\nФайл — '+(file||'не указан')+'\n'+status+(dupe?' · повтор имени':''))
+ });
+ byId('count').textContent=total?'Проверено '+ready+' из '+total:'Заполните первую строку';
+ byId('hint').textContent=duplicate?'Строк с повторяющимися именами — '+duplicate:!total?'Сверяйте названия с файлами в вашей папке.':total===ready?'Вы отметили все заполненные строки. Сверьте список с запросом.':'Осталось сверить строк — '+(total-ready);
+ byId('progress').max=total||1;byId('progress').value=ready;
+ for(const id of ['save','copy','print'])byId(id).disabled=!total;
+ byId('sample').disabled=!!total;byId('add').disabled=rows.length>=100;
+ byId('paper').textContent='Проверено '+ready+' из '+total+'\n\n'+lines.join('\n\n');
+ return 'Рабочая опись файлов\n'+byId('paper').textContent
+}
+byId('clear').onclick=()=>{items.replaceChildren();add();byId('clear').hidden=true;update()};
+items.addEventListener('input',update);items.addEventListener('change',update);
+byId('add').onclick=()=>{const f=add();update();f.focus()};
+byId('undo').onclick=()=>{if(!removed)return;
+ if(items.children.length===1&&!read(items.firstElementChild).some(Boolean))items.replaceChildren();
+ const f=add(removed.values,items.children[removed.index]||null);removed=null;byId('undo').hidden=true;update();f.focus()};
+byId('sample').onclick=()=>{if([...items.children].some(r=>read(r).some(Boolean)))return;
+ items.replaceChildren();add(['1','Договор','01_dogovor.pdf',2]);add(['1','Приложение к договору','01_prilozhenie.pdf',1]);add(['2','Акт','',0]);for(const r of items.children)r.dataset.example=JSON.stringify(read(r)); update();
+ byId('actionResult').textContent='Условный пример. Можно заменить значения в каждой строке.'};
+byId('save').onclick=()=>{const body=update();const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob(['\uFEFF',body],{type:'text/plain;charset=utf-8'}));a.download='opis-faylov.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+byId('copy').onclick=async()=>{const body=update();try{await navigator.clipboard.writeText(body);byId('actionResult').textContent='Опись скопирована.'}catch{byId('preview').textContent=body;byId('preview').className='visible';byId('actionResult').textContent='Выделите и скопируйте текст ниже.'}};
+byId('print').onclick=()=>{update();window.print()};add();update()
+</script></body></html>
