@@ -24,7 +24,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/blog/blog.css">
-<link rel="stylesheet" href="/blog/blog.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Снятие наличных и вопросы банка: что подтверждать и чем","description":"Почему крупные и регулярные снятия наличных вызывают вопросы банка по 115-ФЗ, чем подтвердить расходы и как подготовить пояснения.","inLanguage":"ru","datePublished":"2026-12-19","dateModified":"2026-12-19","mainEntityOfPage":"https://115fz.isn-consult-group.ru/blog/snyatie-nalichnyh-ip-i-ooo/","author":{"@type":"Organization","name":"ISN Consult Group"},"publisher":{"@type":"Organization","name":"ISN Consult Group","url":"https://115fz.isn-consult-group.ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://115fz.isn-consult-group.ru/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://115fz.isn-consult-group.ru/blog/"},{"@type":"ListItem","position":3,"name":"Снятие наличных и вопросы банка: что подтверждать и чем","item":"https://115fz.isn-consult-group.ru/blog/snyatie-nalichnyh-ip-i-ooo/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Снимать наличные запрещено?","acceptedAnswer":{"@type":"Answer","text":"Нет. Но банк может попросить объяснить, зачем нужны суммы и на что они потрачены."}},{"@type":"Question","name":"Есть безопасная доля или сумма?","acceptedAnswer":{"@type":"Answer","text":"Не стоит полагаться на цифры из интернета. Банк смотрит на операции в связке с вашим видом деятельности."}},{"@type":"Question","name":"Расходы без чеков можно объяснить?","acceptedAnswer":{"@type":"Answer","text":"Сложнее. Приложите всё, что подтверждает расход другим способом, и прямо напишите, чего нет и почему."}},{"@type":"Question","name":"Сколько стоит ваша помощь?","acceptedAnswer":{"@type":"Answer","text":"От 35 000 ₽. Окончательная сумма после разбора уведомления и выписки."}}]}</script>
@@ -116,7 +115,41 @@
     <p class="credits">Фотографии: <a href="https://commons.wikimedia.org/wiki/File:Moscow_RussiaCentralBank_M00.jpg">Ludvig14</a>, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BD%D0%BA_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_2009.JPG">Kuba</a>, CC BY 3.0; <a href="https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_State_Bank_Building,_Central_Bank,_Russia.jpg">Vyacheslav Argenberg</a> (две фотографии Ростова), CC BY 4.0. Wikimedia Commons.</p>
   </div>
 </footer>
-<script src="/script.js" defer></script>
+<script data-blog-nav>
+(() => {
+  const year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+  const button = document.getElementById('burger');
+  const nav = document.getElementById('nav');
+  if (!button || !nav) return;
+  button.setAttribute('aria-controls', nav.id);
+  if (!button.hasAttribute('aria-label') && !button.textContent.trim()) button.setAttribute('aria-label', 'Меню');
+  const head = document.getElementById('header');
+  const update = () => head?.classList.toggle('scrolled', window.scrollY > 8 || nav.classList.contains('is-open'));
+  window.addEventListener('scroll', update, {passive: true});
+  function show(open) {
+    nav.classList.toggle('is-open', open);
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Закрыть' : 'Меню';
+    update();
+  }
+  const opened = () => button.getAttribute('aria-expanded') === 'true';
+  button.addEventListener('click', () => show(!opened()));
+  document.addEventListener('click', e => {
+    if (!opened() || button.contains(e.target)) return;
+    if (!nav.contains(e.target) || e.target.closest('a')) show(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && opened()) {
+      show(false);
+      button.focus();
+    }
+  });
+  window.addEventListener('pageshow', () => show(false));
+  window.addEventListener('resize', () => { if (opened() && !button.offsetWidth) show(false); });
+  show(false);
+})();
+</script>
 <script src="/analytics-consent.js" defer data-hit></script>
 </body>
 </html>
