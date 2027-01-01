@@ -272,8 +272,25 @@ function withChecklistSource(lead) {
 
   /* ---------- форма → Worker → Telegram ---------- */
   const form = $('#leadForm'), msg = $('#formMsg');
+  let sendingLead = false;
+  async function submitLead(options) {
+    const request = new AbortController();
+    const deadline = setTimeout(() => request.abort(), 15000);
+    sendingLead = true;
+    try {
+      const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const receipt = await response.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+    } finally {
+      clearTimeout(deadline);
+      sendingLead = false;
+    }
+  }
+
   form?.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sendingLead) return;
     const btn = $('button[type="submit"]', form);
     const orig = btn.textContent;
     const fd = new FormData(form), payload = {};
@@ -297,21 +314,20 @@ function withChecklistSource(lead) {
     btn.textContent = 'Отправляем…';
     msg.className = 'form__msg'; msg.textContent = '';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, {
+      await submitLead({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(withChecklistSource(payload)),
       });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Заявка отправлена';
       msg.className = 'form__msg ok';
       msg.textContent = 'Спасибо. Мы свяжемся с вами в ближайшее время.';
       form.reset();
     } catch (err) {
       console.error(err);
-      btn.textContent = 'Не отправилось';
+      btn.textContent = 'Нет подтверждения';
       msg.className = 'form__msg bad';
-      msg.textContent = 'Не получилось отправить. Напишите нам в Telegram: @suzanna1985.';
+      msg.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Напишите нам в Telegram: @suzanna1985.';
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3500);
     }
